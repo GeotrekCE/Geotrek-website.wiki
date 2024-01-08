@@ -34,6 +34,7 @@
 - Conseil départemental du Gard (CD30)
 - Conseil départemental de Haute-Loire (CD43)
 - Conseil départemental des Pyrénées-Atlantiques (CD66)
+- Conseil départemental des Hautes Pyrénées (CD65)
 
 ## Région :
 
