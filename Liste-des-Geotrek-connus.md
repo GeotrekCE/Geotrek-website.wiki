@@ -20,7 +20,7 @@
 
 - Conseil départemental des Hautes-Alpes (CD05)
 - Conseil départemental des Alpes de Haute-Provence (CD04)
-- Conseil départemental du Jura (CD39)
+- Conseil départemental du Jura (CD39) - https://www.jura-outdoor.com
 - Conseil départemental de Loire-Atlantique (CD44)
 - Conseil départemental de l’Orne (CD61)
 - Conseil départemental du Pas-de-Calais (CD62)
