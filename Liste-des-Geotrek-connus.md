@@ -13,7 +13,8 @@
 * https://biodiv-sports.fr
 * https://geotrekadmin.compiegne-pierrefonds.fr
 * https://destination.marittimemercantour.eu
-* http://www.cheminsdesparcs.fr
+* https://www.cheminsdesparcs.fr
+* https://itineraires.compiegne-pierrefonds.fr/
 
 
 ## Conseils départementaux :
