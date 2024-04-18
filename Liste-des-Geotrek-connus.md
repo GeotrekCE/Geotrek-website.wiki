@@ -86,7 +86,7 @@
 - Office du tourisme Conflent-Canigo
 - CC Cœur et coteaux du Comminges
 - Office du tourisme du Grand Carcassonne
-- Office du tourisme de Valmorel
+- Office du tourisme de Valmorel (https://rando.valmorel.com)
 - Tourisme Ardèche Hermitage (Arche Agglo)
 - Espace Nordique Jurassien
 - CC Albères Côte Vermeille Illibéris
