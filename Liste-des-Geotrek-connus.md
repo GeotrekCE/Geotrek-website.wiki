@@ -63,33 +63,37 @@
 - Parc Naturel Régional des Volcans d’Auvergne - https://decouvertes.parcdesvolcans.fr/
 - Parc Naturel Régional Loire Anjou Touraine
 - Parc Naturel Régional Millevaches - https://rando-millevaches.fr/
- 
+- Parc Naturel Régional des Monts d'Ardèche - https://www.destination-parc-monts-ardeche.fr/ 
+- Parc Naturel Régional du Massif des Bauges - https://rando.parcdesbauges.com/
+- Parc Naturel Régional Normandie-Maine - https://tourisme.parc-naturel-normandie-maine.fr/ 
+- Parc Naturel Régional du Pilat - https://pilat-rando.fr 
+
 ## Autres :
 
 - Agglomération Région Compiègne - https://itineraires.compiegne-pierrefonds.fr/
 - Alès Agglomération - https://alesagglo-evasion.fr/
 - Commune de Torgnon - https://geotrek.tourscience.torgnon.org/
+- Commune de La Thuile - https://www.espacesanbernardo.eu/
 - Communauté de Communes Inter Caux Vexin - https://rando.intercauxvexin.fr/
 - Communauté de Communes Val de Drôme
-- Communauté de Communes Vallées de Gavarnie
-- Communauté de Communes Albères Côte Vermeille Illibéris
+- Communauté de Communes Vallées de Gavarnie - https://rando.valleesdegavarnie.com/ 
 - Communauté de Communes du Sisteronais-Buëch - https://rando.sisteron-buech.fr/
 - Communauté de Communes Cœur et coteaux du Comminges - https://rando.coeurcoteaux-comminges.fr/
 - Communauté de Communes du Ventadour - https://rando-millevaches.fr/
 - Communauté de Communes de Serre-Ponçon - https://www.rando-serreponcon.com
+- Communauté de Communes Albères Côte Vermeille - https://rando.tourisme-pyrenees-mediterranee.fr
+- Communauté De Communes Des Vallées D'aigueblanche - https://rando.valmorel.com
 - Conservatoire d’Espaces Naturels de Haute-Savoie - http://rando.nature-haute-savoie.fr/
 - Espace Nordique Jurassien - https://snowmap.espacenordiquejurassien.com/
-- Espace San Bernardo - https://www.espacesanbernardo.eu/
 - Office du tourisme Conflent-Canigo - https://rando.tourisme-canigo.com/
 - Office du tourisme Sud Vienne Poitou - https://rando.sudviennepoitou.com/
 - Office du tourisme du Grand Carcassonne - https://rando.grand-carcassonne-tourisme.fr/
-- Office du tourisme de Valmorel - https://rando.valmorel.com
 - Office du tourisme Cévennes d'Ardèche - https://rando.cevennes-ardeche.com
-- Office du tourisme Pyrénées Méditerranée - https://rando.tourisme-pyrenees-mediterranee.fr
 - Pays des Écrins - https://rando.paysdesecrins.com/
 - Pays de Lamastre Ardèche - https://rando.pays-lamastre-tourisme.com/
+- Pyrénées Haut Garonnaises - https://rando.cc-pyreneeshautgaronnaises.fr/
 - Tourisme Ardèche Hermitage (Arche Agglo) - https://rando-ardeche-hermitage.fr/
-- OpenIG
-- Via Columbani
+- Via Columbani - https://viacolumbani.com/
+- LPO Biodiv sport - https://biodiv-sports.fr/ 
 - LPO Isère
-
+- OpenIG
