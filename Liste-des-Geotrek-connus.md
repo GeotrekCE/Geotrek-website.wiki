@@ -61,7 +61,7 @@
 - Parc Naturel Régional du Vercors - https://rando.parc-du-vercors.fr/
 - ParcNaturel Régional de l'Aubrac - https://www.rando-aubrac.fr/
 - Parc Naturel Régional des Volcans d’Auvergne - https://decouvertes.parcdesvolcans.fr/
-- Parc Naturel Régional Loire Anjou Touraine
+- Parc Naturel Régional Loire Anjou Touraine - https://rando-loireanjoutouraine.fr/
 - Parc Naturel Régional Millevaches - https://rando-millevaches.fr/
 - Parc Naturel Régional des Monts d'Ardèche - https://www.destination-parc-monts-ardeche.fr/ 
 - Parc Naturel Régional du Massif des Bauges - https://rando.parcdesbauges.com/
