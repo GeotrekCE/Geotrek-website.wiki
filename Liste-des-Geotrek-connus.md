@@ -7,6 +7,7 @@
 - Conseil départemental des Alpes-Maritimes (CD06)
 - Conseil départemental de l’Ariège (CD09)
 - Conseil départemental des Côtes-d'Armor (CD22)
+- Conseil départemental du Doubs (CD25) - https://explore.doubs.fr/
 - Conseil départemental du Gard (CD30) - https://rando.gard.fr/
 - Conseil départemental du Jura (CD39) - https://www.jura-outdoor.com/
 - Conseil départemental de Haute-Loire (CD43) - https://sportsnature.hauteloire.fr/
@@ -21,6 +22,7 @@
 - Conseil départemental du Var (CD83) - https://sportnature.var.fr/
 - Conseil départemental du Vaucluse (CD84)
 - Conseil départemental du Val-d’Oise (CD95)
+
 
 ## Région :
 
@@ -97,4 +99,3 @@
 - LPO Biodiv sport - https://biodiv-sports.fr/ 
 - LPO Isère
 - OpenIG
-- https://explore.doubs.fr
