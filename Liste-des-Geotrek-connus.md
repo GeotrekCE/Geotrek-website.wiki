@@ -59,7 +59,7 @@
 - Parc Naturel Régional des Queyras - https://www.cheminsdesparcs.fr/
 - Parc Naturel Régional du Verdon - https://www.cheminsdesparcs.fr/
 - Parc Naturel Régional du Vercors - https://rando.parc-du-vercors.fr/
-- ParcNaturel Régional de l'Aubrac - https://www.rando-aubrac.fr/
+- Parc Naturel Régional de l'Aubrac - https://www.rando-aubrac.fr/
 - Parc Naturel Régional des Volcans d’Auvergne - https://decouvertes.parcdesvolcans.fr/
 - Parc Naturel Régional Loire Anjou Touraine - https://rando-loireanjoutouraine.fr/
 - Parc Naturel Régional Millevaches - https://rando-millevaches.fr/
