@@ -1,6 +1,4 @@
-* https://biodiv-sports.fr
-
-## Conseils départementaux :
+## Conseils départementaux 
 
 - Conseil départemental des Alpes de Haute-Provence (CD04)
 - Conseil départemental des Hautes-Alpes (CD05) - https://alpesrando.net/
@@ -23,13 +21,12 @@
 - Conseil départemental du Vaucluse (CD84)
 - Conseil départemental du Val-d’Oise (CD95)
 
-
-## Région :
+## Région 
 
 - Agence Régionale du Tourisme Grand-Est - https://randonnee-ardennes.com/ / https://rando.destinationchampagne.fr/
 - AURA Tourisme
  
-## Parcs Nationaux :
+## Parcs Nationaux 
 
 - Parc National de Port-Cros - https://destination.portcros-parcnational.fr/
 - Parc National de la Vanoise - https://rando.vanoise.com/
@@ -42,10 +39,10 @@
 - Parc National de Forets - https://rando.forets-parcnational.fr/
 - Parc National du Mercantour - http://destination.marittimemercantour.eu/
  
-## Parcs Naturels Régionaux :
+## Parcs Naturels Régionaux 
 
 - Parc Naturel Régional du Perche - https://rando-perche.fr/
-- Parc Naturel Régional des Vosges du Nord - https://rando.parc-vosges-nord.fr/
+- Parc Naturel Régional des Vosges du Nord - https://randovosgesdunord.fr/
 - Parc Naturel Régional des Grands Causses - https://rando.parc-grands-causses.fr/
 - Parc Naturel Régional du Haut-Jura - https://randonature.parc-haut-jura.fr/
 - Parc Naturel Régional Oise - Pays de France - http://rando.pnr-idf.fr/
@@ -70,7 +67,7 @@
 - Parc Naturel Régional Normandie-Maine - https://tourisme.parc-naturel-normandie-maine.fr/ 
 - Parc Naturel Régional du Pilat - https://pilat-rando.fr 
 
-## Autres :
+## Autres 
 
 - Agglomération Région Compiègne - https://itineraires.compiegne-pierrefonds.fr/
 - Alès Agglomération - https://alesagglo-evasion.fr/
