@@ -32,7 +32,7 @@
 - Parc National de la Vanoise - https://rando.vanoise.com/
 - Parc National des Calanques
 - Parc National des Cévennes - https://destination.cevennes-parcnational.fr/
-- Parc National des Écrins - https://rando.ecrins-parcnational.fr/
+- Parc National des Écrins - https://rando.ecrins-parcnational.fr/ / https://destination.ecrins-parcnational.fr/
 - Parc National Amazonien de Guyane
 - Parc National de Guadeloupe - https://www.randoguadeloupe.gp/
 - Parc national de la Réunion - http://randotectec.reunion-parcnational.fr/
