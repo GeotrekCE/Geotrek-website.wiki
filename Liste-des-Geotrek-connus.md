@@ -85,7 +85,7 @@
 |Communauté de Communes Cœur et coteaux du Comminges | https://rando.coeurcoteaux-comminges.fr/|
 |Communauté de communes Conflent Canigó | https://rando.tourisme-canigo.com/|
 |Communauté de Communes Inter Caux Vexin | https://rando.intercauxvexin.fr/|
-|Communauté De Communes des Pyrénées Haut Garonnaises|https://rando.cc-pyreneeshautgaronnaises.fr/|
+|Communauté De Communes des Pyrénées-Haut-Garonnaises|https://rando.cc-pyreneeshautgaronnaises.fr/|
 |Communauté de Communes Val de Drôme|
 |Communauté de Communes Vallées de Gavarnie | https://rando.valleesdegavarnie.com/ |
 |Communauté de Communes de Serre-Ponçon | https://www.rando-serreponcon.com|
