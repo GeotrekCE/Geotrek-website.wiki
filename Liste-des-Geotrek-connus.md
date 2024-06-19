@@ -7,7 +7,7 @@
 |Conseil départemental des Alpes-Maritimes (CD06)| |   
 |Conseil départemental de l’Ariège (CD09)|  |  
 |Conseil départemental des Côtes-d'Armor (CD22)|  |  
-|Conseil départemental du Doubs (CD25) |    https://explore.doubs.fr/|   | 
+|Conseil départemental du Doubs (CD25) |    https://explore.doubs.fr/| [Play Store](https://play.google.com/store/apps/details?id=io.geotrek.doubs) / [Apple Store](https://apps.apple.com/nz/app/exploredoubs/id6503300810)  | 
 |Conseil départemental du Gard (CD30) |    https://rando.gard.fr/|   | 
 |Conseil départemental du Jura (CD39) |    https://www.jura-outdoor.com/|   | 
 |Conseil départemental de Haute-Loire (CD43) |    https://sportsnature.hauteloire.fr/|  |  
@@ -66,7 +66,7 @@
 |Parc Naturel Régional des Grands Causses | https://rando.parc-grands-causses.fr/||
 |Parc Naturel Régional du Haut-Jura | https://randonature.parc-haut-jura.fr/||
 |Parc Naturel Régional de Livradois-Forez | https://www.livradois-forez-rando.fr/||
-|Parc Naturel Régional Loire Anjou Touraine | https://rando-loireanjoutouraine.fr/||
+|Parc Naturel Régional Loire Anjou Touraine | https://rando-loireanjoutouraine.fr/|[Play Store](https://play.google.com/store/apps/details?id=io.loireanjoutouraine.geotrek) / [Apple Store](https://apps.apple.com/nz/app/rando-loire-anjou-touraine/id6468810969)|
 |Parc Naturel Régional du Massif des Bauges | https://rando.parcdesbauges.com/||
 |Parc Naturel Régional Millevaches | https://rando-millevaches.fr/||
 |Parc Naturel Régional des Monts d'Ardèche | https://www.destination-parc-monts-ardeche.fr/ ||
@@ -91,7 +91,7 @@
 |Communauté de Communes de Serre-Ponçon | https://www.rando-serreponcon.com||
 |Communauté de Communes du Sisteronais-Buëch | https://rando.sisteron-buech.fr/||
 |Communauté De Communes Des Vallées D'aigueblanche | https://rando.valmorel.com||
-|Agglomération de la région de Compiègne | https://itineraires.compiegne-pierrefonds.fr/||
+|Agglomération de la région de Compiègne | https://itineraires.compiegne-pierrefonds.fr/|[Play Store](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296)|
 |Tourisme Ardèche Hermitage (Arche Agglo) | https://rando-ardeche-hermitage.fr/||
 |Alès Agglomération | https://alesagglo-evasion.fr/||
 |Commune de La Thuile | https://www.espacesanbernardo.eu/||
