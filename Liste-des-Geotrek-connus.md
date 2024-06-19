@@ -78,7 +78,6 @@
 - Communauté de Communes Vallées de Gavarnie - https://rando.valleesdegavarnie.com/ 
 - Communauté de Communes du Sisteronais-Buëch - https://rando.sisteron-buech.fr/
 - Communauté de Communes Cœur et coteaux du Comminges - https://rando.coeurcoteaux-comminges.fr/
-- Communauté de Communes du Ventadour - https://rando-millevaches.fr/
 - Communauté de Communes de Serre-Ponçon - https://www.rando-serreponcon.com
 - Communauté de Communes Albères Côte Vermeille - https://rando.tourisme-pyrenees-mediterranee.fr
 - Communauté De Communes Des Vallées D'aigueblanche - https://rando.valmorel.com
