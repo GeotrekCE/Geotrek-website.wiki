@@ -83,6 +83,7 @@
 | ------ | ------ |
 |Communauté de Communes Albères Côte Vermeille | https://rando.tourisme-pyrenees-mediterranee.fr|
 |Communauté de Communes Cœur et coteaux du Comminges | https://rando.coeurcoteaux-comminges.fr/|
+|Communauté de communes Conflent Canigó | https://rando.tourisme-canigo.com/|
 |Communauté de Communes Inter Caux Vexin | https://rando.intercauxvexin.fr/|
 |Communauté De Communes des Pyrénées Haut Garonnaises|https://rando.cc-pyreneeshautgaronnaises.fr/|
 |Communauté de Communes Val de Drôme|
@@ -96,7 +97,6 @@
 |Commune de La Thuile | https://www.espacesanbernardo.eu/|
 |Commune de Torgnon | https://geotrek.tourscience.torgnon.org/|
 |Office du tourisme Cévennes d'Ardèche | https://rando.cevennes-ardeche.com|
-|Office du tourisme Conflent-Canigo | https://rando.tourisme-canigo.com/|
 |Office du tourisme du Grand Carcassonne | https://rando.grand-carcassonne-tourisme.fr/|
 |Office du tourisme Sud Vienne Poitou | https://rando.sudviennepoitou.com/|
 |Pays des Écrins | https://rando.paysdesecrins.com/|
