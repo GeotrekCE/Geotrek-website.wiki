@@ -81,6 +81,7 @@
 - Communauté de Communes de Serre-Ponçon - https://www.rando-serreponcon.com
 - Communauté de Communes Albères Côte Vermeille - https://rando.tourisme-pyrenees-mediterranee.fr
 - Communauté De Communes Des Vallées D'aigueblanche - https://rando.valmorel.com
+- Communauté De Communes des Pyrénées Haut Garonnaises - https://rando.cc-pyreneeshautgaronnaises.fr/
 - Conservatoire d’Espaces Naturels de Haute-Savoie - http://rando.nature-haute-savoie.fr/
 - Espace Nordique Jurassien - https://snowmap.espacenordiquejurassien.com/
 - Office du tourisme Conflent-Canigo - https://rando.tourisme-canigo.com/
@@ -89,7 +90,6 @@
 - Office du tourisme Cévennes d'Ardèche - https://rando.cevennes-ardeche.com
 - Pays des Écrins - https://rando.paysdesecrins.com/
 - Pays de Lamastre Ardèche - https://rando.pays-lamastre-tourisme.com/
-- Pyrénées Haut Garonnaises - https://rando.cc-pyreneeshautgaronnaises.fr/
 - Tourisme Ardèche Hermitage (Arche Agglo) - https://rando-ardeche-hermitage.fr/
 - Via Columbani - https://viacolumbani.com/
 - LPO Biodiv sport - https://biodiv-sports.fr/ 
