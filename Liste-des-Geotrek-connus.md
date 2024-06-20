@@ -2,7 +2,7 @@
 
 | Structure | URL rando |App mobile|
 | ------ | ------ |------ |
-|Conseil départemental des Alpes de Haute-Provence (CD04)| |   
+|Conseil départemental des Alpes-de-Haute-Provence (CD04)| |   
 |Conseil départemental des Hautes-Alpes (CD05) |    https://alpesrando.net/|   | 
 |Conseil départemental des Alpes-Maritimes (CD06)| |   
 |Conseil départemental de l’Ariège (CD09)|  |  
