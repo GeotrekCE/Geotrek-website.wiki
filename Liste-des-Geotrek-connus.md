@@ -38,7 +38,7 @@
 | ------ | ------ |------ |
 |    Parc National Amazonien de Guyane|||
 |    Parc National des Calanques|||
-|    Parc National des Cévennes |    https://destination.cevennes-parcnational.fr/||
+|    Parc National des Cévennes |    https://destination.cevennes-parcnational.fr/ & https://rando.lozere.fr/||
 |    Parc National des Écrins |    https://rando.ecrins-parcnational.fr/ & https://destination.ecrins-parcnational.fr/ & https://www.alpesrando.net||
 |    Parc National de Forets |    https://rando.forets-parcnational.fr/||
 |    Parc National de Guadeloupe |    https://www.randoguadeloupe.gp/|[Google Play](https://apps.apple.com/us/app/rando-guadeloupe/id1261275189?l=fr&ls=1) / [Apple Store](https://play.google.com/store/apps/details?id=com.guadeloupe.rando)|
@@ -62,8 +62,8 @@
 |Parc Naturel Régional du Vexin français | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
 |Parc Naturel Régional de la Haute-Vallée de Chevreuse | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
 |Parc Naturel Régional du Gâtinais Français | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
-|Parc Naturel Régional de l'Aubrac | https://www.rando-aubrac.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.makinacorpus.pnrgrandscausses) / [Apple Store](https://itunes.apple.com/fr/app/rando-grands-causses/id1110023235)|
-|Parc Naturel Régional des Grands Causses | https://rando.parc-grands-causses.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.makinacorpus.pnrgrandscausses) / [Apple Store](https://itunes.apple.com/fr/app/rando-grands-causses/id1110023235)|
+|Parc Naturel Régional de l'Aubrac | https://www.rando-aubrac.fr/ & https://rando.lozere.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.makinacorpus.pnrgrandscausses) / [Apple Store](https://itunes.apple.com/fr/app/rando-grands-causses/id1110023235)|
+|Parc Naturel Régional des Grands Causses | https://rando.parc-grands-causses.fr/ & https://rando.lozere.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.makinacorpus.pnrgrandscausses) / [Apple Store](https://itunes.apple.com/fr/app/rando-grands-causses/id1110023235)|
 |Parc Naturel Régional du Haut-Jura | https://randonature.parc-haut-jura.fr/ & https://www.jura-outdoor.com/|[Google Play](https://play.google.com/store/apps/details?id=com.jura.rando&hl=fr) |
 |Parc Naturel Régional de Livradois-Forez | https://www.livradois-forez-rando.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.livradoisforez.rando) / [Apple Store](https://itunes.apple.com/us/app/livradois-forez-rando/id1447094321?l=fr&ls=1&mt=8)|
 |Parc Naturel Régional Loire Anjou Touraine | https://rando-loireanjoutouraine.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.loireanjoutouraine.geotrek) / [Apple Store](https://apps.apple.com/nz/app/rando-loire-anjou-touraine/id6468810969)|
