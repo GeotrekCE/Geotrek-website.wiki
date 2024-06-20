@@ -87,7 +87,7 @@
 |Communauté de Communes Inter Caux Vexin | https://rando.intercauxvexin.fr/||
 |Communauté De Communes des Pyrénées-Haut-Garonnaises|https://rando.cc-pyreneeshautgaronnaises.fr/||
 |Communauté de Communes Val de Drôme||
-|Communauté de Communes Vallées de Gavarnie | https://rando.valleesdegavarnie.com/ |[Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651)|
+|Communauté de Communes Vallées de Gavarnie | https://rando.valleesdegavarnie.com/ |[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg)[Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651)|
 |Communauté de Communes de Serre-Ponçon | https://www.rando-serreponcon.com||
 |Communauté de Communes du Sisteronais-Buëch | https://rando.sisteron-buech.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.buech&hl=fr) / [Apple Store](https://play.google.com/store/apps/details?id=io.geotrek.buech)|
 |Communauté De Communes Des Vallées D'aigueblanche | https://rando.valmorel.com||
