@@ -71,7 +71,7 @@
 |Parc Naturel Régional Millevaches | https://rando-millevaches.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.millevaches) / [Apple Store](https://apps.apple.com/us/app/rando-millevaches/id1471346924?l=fr&ls=1)|
 |Parc Naturel Régional des Monts d'Ardèche | https://www.destination-parc-monts-ardeche.fr/ ||
 |Parc Naturel Régional Normandie-Maine | https://tourisme.parc-naturel-normandie-maine.fr/ ||
-|Parc Naturel Régional du Perche | https://rando-perche.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.perche) / [Apple Store](https://apps.apple.com/us/app/rando-perche/id1481063771?l=fr&ls=1)|
+|Parc Naturel Régional du Perche | https://rando-perche.fr/||
 |Parc Naturel Régional du Pilat | https://pilat-rando.fr ||
 |Parc Naturel Régional du Vercors | https://rando.parc-du-vercors.fr/||
 |Parc Naturel Régional des Volcans d’Auvergne | https://decouvertes.parcdesvolcans.fr/||
@@ -87,7 +87,7 @@
 |Communauté de Communes Inter Caux Vexin | https://rando.intercauxvexin.fr/||
 |Communauté De Communes des Pyrénées-Haut-Garonnaises|https://rando.cc-pyreneeshautgaronnaises.fr/||
 |Communauté de Communes Val de Drôme||
-|Communauté de Communes Vallées de Gavarnie | https://rando.valleesdegavarnie.com/ |[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg)[Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651)|
+|Communauté de Communes Vallées de Gavarnie | https://rando.valleesdegavarnie.com/ |[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651)|
 |Communauté de Communes de Serre-Ponçon | https://www.rando-serreponcon.com||
 |Communauté de Communes du Sisteronais-Buëch | https://rando.sisteron-buech.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.buech&hl=fr) / [Apple Store](https://play.google.com/store/apps/details?id=io.geotrek.buech)|
 |Communauté De Communes Des Vallées D'aigueblanche | https://rando.valmorel.com||
