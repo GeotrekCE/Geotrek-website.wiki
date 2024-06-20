@@ -27,7 +27,7 @@
 
 | Structure | URL rando |App mobile |
 | ------ | ------ |------ |
-|Agence Régionale du Tourisme Grand-Est|   https://randonnee-ardennes.com/ / https://rando.destinationchampagne.fr/||
+|Agence Régionale du Tourisme Grand-Est|   https://randonnee-ardennes.com/ & https://rando.destinationchampagne.fr/||
 |AURA Tourisme |    https://alpesrando.net/|   |
 
 
@@ -39,7 +39,7 @@
 |    Parc National Amazonien de Guyane|||
 |    Parc National des Calanques|||
 |    Parc National des Cévennes |    https://destination.cevennes-parcnational.fr/||
-|    Parc National des Écrins |    https://rando.ecrins-parcnational.fr/ / https://destination.ecrins-parcnational.fr/||
+|    Parc National des Écrins |    https://rando.ecrins-parcnational.fr/ & https://destination.ecrins-parcnational.fr/ & https://www.alpesrando.net||
 |    Parc National de Forets |    https://rando.forets-parcnational.fr/||
 |    Parc National de Guadeloupe |    https://www.randoguadeloupe.gp/|[Google Play](https://apps.apple.com/us/app/rando-guadeloupe/id1261275189?l=fr&ls=1) / [Apple Store](https://play.google.com/store/apps/details?id=com.guadeloupe.rando)|
 |    Parc National du Mercantour |    http://destination.marittimemercantour.eu/||
@@ -51,20 +51,20 @@
 
 | Structure | URL rando |App mobile |
 | ------ | ------ |------ |
-|Parc Naturel Régional des Alpilles | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
-|Parc Naturel Régional des Baronnies provençales | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
-|Parc Naturel Régional de Camargue | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
-|Parc Naturel Régional du Lubéron | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
-|Parc Naturel Régional Préalpes d’Azur | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
-|Parc Naturel Régional des Queyras | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
-|Parc Naturel Régional du Verdon | https://www.cheminsdesparcs.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional des Alpilles | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional des Baronnies provençales | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional de Camargue | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional du Lubéron | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional Préalpes d’Azur | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional des Queyras | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
+|Parc Naturel Régional du Verdon | https://www.cheminsdesparcs.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469)|
 |Parc Naturel Régional Oise - Pays de France | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
 |Parc Naturel Régional du Vexin français | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
 |Parc Naturel Régional de la Haute-Vallée de Chevreuse | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
 |Parc Naturel Régional du Gâtinais Français | http://rando.pnr-idf.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.oise.rando) / [Apple Store](https://itunes.apple.com/us/app/rando-parc-oise-pays-de-france/id1452503010?l=fr&ls=1&mt=8) & [Google Play](https://itunes.apple.com/us/app/balades-parcs-naturels-idf/id1455992472?l=fr&ls=1&mt=8) / [Apple Store](https://play.google.com/store/apps/details?id=com.idf.rando)|
 |Parc Naturel Régional de l'Aubrac | https://www.rando-aubrac.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.makinacorpus.pnrgrandscausses) / [Apple Store](https://itunes.apple.com/fr/app/rando-grands-causses/id1110023235)|
 |Parc Naturel Régional des Grands Causses | https://rando.parc-grands-causses.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.makinacorpus.pnrgrandscausses) / [Apple Store](https://itunes.apple.com/fr/app/rando-grands-causses/id1110023235)|
-|Parc Naturel Régional du Haut-Jura | https://randonature.parc-haut-jura.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.jura.rando&hl=fr) / [Apple Store](https://apps.apple.com/us/app/id1373636894)|
+|Parc Naturel Régional du Haut-Jura | https://randonature.parc-haut-jura.fr/ & https://www.jura-outdoor.com/|[Google Play](https://play.google.com/store/apps/details?id=com.jura.rando&hl=fr) / [Apple Store](https://apps.apple.com/us/app/id1373636894)|
 |Parc Naturel Régional de Livradois-Forez | https://www.livradois-forez-rando.fr/|[Google Play](https://play.google.com/store/apps/details?id=com.livradoisforez.rando) / [Apple Store](https://itunes.apple.com/us/app/livradois-forez-rando/id1447094321?l=fr&ls=1&mt=8)|
 |Parc Naturel Régional Loire Anjou Touraine | https://rando-loireanjoutouraine.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.loireanjoutouraine.geotrek) / [Apple Store](https://apps.apple.com/nz/app/rando-loire-anjou-touraine/id6468810969)|
 |Parc Naturel Régional du Massif des Bauges | https://rando.parcdesbauges.com/||
@@ -89,7 +89,7 @@
 |Communauté de Communes Val de Drôme||
 |Communauté de Communes Vallées de Gavarnie | https://rando.valleesdegavarnie.com/ |[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651)|
 |Communauté de Communes de Serre-Ponçon | https://www.rando-serreponcon.com||
-|Communauté de Communes du Sisteronais-Buëch | https://rando.sisteron-buech.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.buech&hl=fr) / [Apple Store](https://play.google.com/store/apps/details?id=io.geotrek.buech)|
+|Communauté de Communes du Sisteronais-Buëch | https://rando.sisteron-buech.fr/ & https://www.alpesrando.net|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.buech&hl=fr) / [Apple Store](https://play.google.com/store/apps/details?id=io.geotrek.buech)|
 |Communauté De Communes Des Vallées D'aigueblanche | https://rando.valmorel.com||
 |Agglomération de la région de Compiègne | https://itineraires.compiegne-pierrefonds.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296)|
 |Tourisme Ardèche Hermitage (Arche Agglo) | https://rando-ardeche-hermitage.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.archeagglo) / [Apple Store](https://apps.apple.com/fr/app/rando-ard%C3%A8che-hermitage/id1500717874)|
@@ -102,7 +102,7 @@
 |Pays des Écrins | https://rando.paysdesecrins.com/||
 |Pays de Lamastre Ardèche | https://rando.pays-lamastre-tourisme.com/||
 |Conservatoire d’Espaces Naturels de Haute-Savoie | http://rando.nature-haute-savoie.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.naturehautesavoie) / [Apple Store](https://apps.apple.com/us/app/randonature-haute-savoie/id1570251355)|
-|Espace Nordique Jurassien | https://snowmap.espacenordiquejurassien.com/||
+|Espace Nordique Jurassien | https://snowmap.espacenordiquejurassien.com/ & https://www.jura-outdoor.com/||
 |Via Columbani | https://viacolumbani.com/||
 |LPO Biodiv sport | https://biodiv-sports.fr/ ||
 |LPO Isère||
