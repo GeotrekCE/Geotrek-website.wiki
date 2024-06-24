@@ -28,7 +28,7 @@
 | Structure | URL rando |App mobile |
 | ------ | ------ |------ |
 |Agence Régionale du Tourisme Grand-Est|   https://randonnee-ardennes.com/ & https://rando.destinationchampagne.fr/|||
-|AURA Tourisme |    https://alpesrando.net/|   |
+|AURA Tourisme |    https://www.laregionduvelo.fr/ & https://alpesrando.net/|   |
 
 
  
