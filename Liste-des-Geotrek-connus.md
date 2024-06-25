@@ -82,6 +82,7 @@
 | Structure | URL rando |App mobile |
 | ------ | ------ |------ |
 |Communauté de Communes Albères Côte Vermeille | https://rando.tourisme-pyrenees-mediterranee.fr||
+|Communauté de Communes Alès Agglomération | https://alesagglo-evasion.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.ales.geotrek) / [Apple Store](https://apps.apple.com/us/app/al%C3%A8s-agglo-%C3%A9vasion/id1671988491)|
 |Communauté de Communes Cœur et coteaux du Comminges | https://rando.coeurcoteaux-comminges.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccccc) / [Apple Store](https://apps.apple.com/us/app/rando-comminges/id1474767589?l=fr&ls=1) |
 |Communauté de communes Conflent Canigó | https://rando.tourisme-canigo.com/||
 |Communauté de Communes Inter Caux Vexin | https://rando.intercauxvexin.fr/||
@@ -93,7 +94,6 @@
 |Communauté De Communes Des Vallées D'aigueblanche | https://rando.valmorel.com||
 |Agglomération de la région de Compiègne | https://itineraires.compiegne-pierrefonds.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296)|
 |Tourisme Ardèche Hermitage (Arche Agglo) | https://rando-ardeche-hermitage.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.geotrek.archeagglo) / [Apple Store](https://apps.apple.com/fr/app/rando-ard%C3%A8che-hermitage/id1500717874)|
-|Alès Agglomération | https://alesagglo-evasion.fr/|[Google Play](https://play.google.com/store/apps/details?id=io.ales.geotrek) / [Apple Store](https://apps.apple.com/us/app/al%C3%A8s-agglo-%C3%A9vasion/id1671988491)|
 |Commune de La Thuile | https://www.espacesanbernardo.eu/||
 |Commune de Torgnon | https://geotrek.tourscience.torgnon.org/||
 |Office du tourisme Cévennes d'Ardèche | https://rando.cevennes-ardeche.com||
