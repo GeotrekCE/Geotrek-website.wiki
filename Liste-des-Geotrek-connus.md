@@ -1,3 +1,12 @@
+🗺️ **[Carte des utilisateurs](https://geotrek.fr/utilisateurs.html)** 🗺️
+
+## Régions 
+
+| Structure | URL rando |App mobile |
+| ------ | ------ |------ |
+|Agence Régionale du Tourisme Grand-Est|   https://randonnee-ardennes.com/ & https://rando.destinationchampagne.fr/|||
+|AURA Tourisme |    https://www.laregionduvelo.fr/ & https://alpesrando.net/|   |
+
 ## Conseils départementaux 
 
 | Structure | URL rando |App mobile|
@@ -22,14 +31,6 @@
 |Conseil départemental du Var (CD83) |    https://sportnature.var.fr/| [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.sportnaturevar) / [Apple Store](https://apps.apple.com/us/app/sport-nature-var/id1570119081)  |
 |Conseil départemental du Vaucluse (CD84)|   |   
 |Conseil départemental du Val d’Oise (CD95)|  |   
-
-## Région 
-
-| Structure | URL rando |App mobile |
-| ------ | ------ |------ |
-|Agence Régionale du Tourisme Grand-Est|   https://randonnee-ardennes.com/ & https://rando.destinationchampagne.fr/|||
-|AURA Tourisme |    https://www.laregionduvelo.fr/ & https://alpesrando.net/|   |
-
 
  
 ## Parcs Nationaux 
