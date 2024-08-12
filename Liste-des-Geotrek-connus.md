@@ -21,6 +21,7 @@
 |Conseil départemental du Jura (CD39) |    https://www.jura-outdoor.com/| [Google Play](https://play.google.com/store/apps/details?id=io.jura.geotrek) / [Apple Store](https://apps.apple.com/app/jura-outdoor/id6446137384)  | 
 |Conseil départemental de Haute-Loire (CD43) |    https://sportsnature.hauteloire.fr/| [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.hauteloire&hl=en_US) / [Apple Store](https://apps.apple.com/fr/app/rando-s-en-haute-loire/id1533235343) | 
 |Conseil départemental de Loire-Atlantique (CD44) |    https://rando.loire-atlantique.fr/| [Google Play](https://apps.apple.com/fr/app/rando-loire-atlantique/id996032017) / [Apple Store](https://play.google.com/store/apps/details?id=com.makinacorpus.randoloireatlantique&hl=fr&gl=fr)  |  
+|Conseil départemental du Lot (CD46)|  |  
 |Conseil départemental de la Lozère (CD48) |    https://rando.lozere.fr/|   |  
 |Conseil départemental de l’Orne (CD61) |    https://www.randonnee-normandie.com/|   |  
 |Conseil départemental du Pas-de-Calais (CD62) |    https://www.escapade62.fr/|  |   
