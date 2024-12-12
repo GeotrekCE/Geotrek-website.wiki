@@ -50,4 +50,41 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc National de la Réunion | [Rando Tec-Tec](http://randotectec.reunion-parcnational.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.tectec.rando&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/rando-tec-tec/id1339703678) |
 | Parc National de la Vanoise | [Rando Vanoise](https://rando.vanoise.com/) | Non disponible |
 
+## 🌲 Parcs Naturels Régionaux
+
+| **Structure** | **URL Rando** | **App Mobile** |
+|---------------|---------------|----------------|
+| Parc Naturel Régional des Alpilles | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional des Baronnies Provençales | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional de Camargue | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional du Lubéron | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional Préalpes d’Azur | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional des Queyras | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional du Verdon | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional de l'Aubrac | [Rando Aubrac](https://www.rando-aubrac.fr/) | Non disponible |
+| Parc Naturel Régional des Grands Causses | [Rando Grands Causses](https://rando.parc-grands-causses.fr/) | Non disponible |
+| Parc Naturel Régional des Monts d'Ardèche | [Destination Monts d'Ardèche](https://www.destination-parc-monts-ardeche.fr/) | Non disponible |
+| Parc Naturel Régional Normandie-Maine | [Tourisme Normandie-Maine](https://tourisme.parc-naturel-normandie-maine.fr/) | Non disponible |
+| Parc Naturel Régional du Perche | [Rando Perche](https://rando-perche.fr/) | Non disponible |
+| Parc Naturel Régional du Pilat | [Pilat Rando](https://pilat-rando.fr) | Non disponible |
+
+## 🏡 Autres Structures
+
+| **Structure** | **URL Rando** | **App Mobile** |
+|---------------|---------------|----------------|
+| Communauté de Communes Albères Côte Vermeille | [Rando Pyrénées Méditerranée](https://rando.tourisme-pyrenees-mediterranee.fr) | Non disponible |
+| Communauté de Communes Alès Agglomération | [Alès Agglo Évasion](https://alesagglo-evasion.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.ales.geotrek) / [Apple Store](https://apps.apple.com/us/app/al%C3%A8s-agglo-%C3%A9vasion/id1671988491) |
+| Communauté de Communes Cœur et Coteaux du Comminges | [Rando Comminges](https://rando.coeurcoteaux-comminges.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccccc) / [Apple Store](https://apps.apple.com/us/app/rando-comminges/id1474767589?l=fr&ls=1) |
+| Communauté de Communes Inter Caux Vexin | [Rando Inter Caux Vexin](https://rando.intercauxvexin.fr/) | Non disponible |
+| Communauté de Communes Vallées de Gavarnie | [Rando Vallées de Gavarnie](https://rando.valleesdegavarnie.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651) |
+| Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296) |
+| Office du tourisme Cévennes d'Ardèche | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
+| Office du tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
+| Pays des Écrins | [Rando Pays des Écrins](https://rando.paysdesecrins.com/) | Non disponible |
+| Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | Non disponible |
+| Conservatoire d’Espaces Naturels de Haute-Savoie | [Rando Nature Haute-Savoie](http://rando.nature-haute-savoie.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.naturehautesavoie) / [Apple Store](https://apps.apple.com/us/app/randonature-haute-savoie/id1570251355) |
+| Espace Nordique Jurassien | [Snowmap Jurassien](https://snowmap.espacenordiquejurassien.com/) / [Jura Outdoor](https://www.jura-outdoor.com/) | Non disponible |
+| Via Columbani | [Via Columbani](https://viacolumbani.com/) | Non disponible |
+| LPO Biodiv Sport | [Biodiv Sports](https://biodiv-sports.fr/) | Non disponible |
+| Maison des Vins & du Tourisme - Rhône Crussol | [Rando Rhône Crussol](https://rando.rhonecrussol-ardeche.com/) | Non disponible |
 
