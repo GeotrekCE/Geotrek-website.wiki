@@ -87,4 +87,5 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Via Columbani | [Via Columbani](https://viacolumbani.com/) | Non disponible |
 | LPO Biodiv Sport | [Biodiv Sports](https://biodiv-sports.fr/) | Non disponible |
 | Maison des Vins & du Tourisme - Rhône Crussol | [Rando Rhône Crussol](https://rando.rhonecrussol-ardeche.com/) | Non disponible |
+| Itinéraires Touristiques des Abbayes Chalaisiennes | [ITAC](https://rando.itineraireschalaisiens.fr/) / [Alpes Rando](https://www.alpesrando.net)| Non disponible |
 
