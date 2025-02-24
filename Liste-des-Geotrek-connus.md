@@ -67,7 +67,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional Normandie-Maine | [Tourisme Normandie-Maine](https://tourisme.parc-naturel-normandie-maine.fr/) | Non disponible |
 | Parc Naturel Régional du Perche | [Rando Perche](https://rando-perche.fr/) | Non disponible |
 | Parc Naturel Régional du Pilat | [Pilat Rando](https://pilat-rando.fr) | Non disponible |
-| Parc Naturel Régional des Vosges du Nord | [Parc Vosges Nord](https://www.parc-vosges-nord.fr/) | Non disponible |
+| Parc Naturel Régional des Vosges du Nord | [Rando Vosges Nord](https://www.randovosgesdunord.fr/) | Non disponible |
 
 ## 🏡 Autres Structures
 
