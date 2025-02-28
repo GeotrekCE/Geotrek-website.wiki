@@ -61,6 +61,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional Préalpes d’Azur | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
 | Parc Naturel Régional des Queyras | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
 | Parc Naturel Régional du Verdon | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
+| Parc Naturel Régional de la Sainte-Baume | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
 | Parc Naturel Régional de l'Aubrac | [Rando Aubrac](https://www.rando-aubrac.fr/) | Non disponible |
 | Parc Naturel Régional des Grands Causses | [Rando Grands Causses](https://rando.parc-grands-causses.fr/) | Non disponible |
 | Parc Naturel Régional des Monts d'Ardèche | [Destination Monts d'Ardèche](https://www.destination-parc-monts-ardeche.fr/) | Non disponible |
@@ -68,7 +69,13 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional du Perche | [Rando Perche](https://rando-perche.fr/) | Non disponible |
 | Parc Naturel Régional du Pilat | [Pilat Rando](https://pilat-rando.fr) | Non disponible |
 | Parc Naturel Régional des Vosges du Nord | [Rando Vosges Nord](https://www.randovosgesdunord.fr/) | Non disponible |
-| Parc Naturel Régional du Morvan | [Rando Parc du Morvan](https://rando.parcdumorvan.org) | Non disponible |
+| Parc Naturel Régional du Morvan | [Rando Morvan](https://rando.parcdumorvan.org) | Non disponible |
+| Parc Naturel Régional du Livradois-Forez | [Rando Livradois-Forez](https://rando.parc-livradois-forez.org/) | Non disponible |
+| Parcs Naturels Régionaux d'Ile-de-France | [Rando Idf](https://rando.pnr-idf.fr/) | Non disponible |
+| Parc Naturel Régional du Vercors | [Rando Vercors](https://rando.parc-du-vercors.fr/) | Non disponible |
+| Parc Naturel Régional de Mille vaches en Limousin| [Rando Mille Vaches](https://rando-millevaches.fr/) | Non disponible|
+| Parc Naturel Régional des volcans d'Auvergne | [Découvrir Parc Volcan](https://www.decouvrir.parcdesvolcans.fr/randonnees)| Non disponible |
+| Parc Naturel Régional de Loire-Anjou-Touraine| [Rando Loire-Anjou-Touraine](https://rando-loireanjoutouraine.fr/) | Non disponible |
 
 ## 🏡 Autres Structures
 
