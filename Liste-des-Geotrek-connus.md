@@ -80,7 +80,8 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Communauté de Communes Inter Caux Vexin | [Rando Inter Caux Vexin](https://rando.intercauxvexin.fr/) | Non disponible |
 | Communauté de Communes Vallées de Gavarnie | [Rando Vallées de Gavarnie](https://rando.valleesdegavarnie.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651) |
 | Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296) |
-| Office du tourisme Cévennes d'Ardèche | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
+| Office du tourisme Cévennes d'Ardèche | [Vallée de la Drôme Rando](https://randonnee-vallee-de-la-drome.com/) | Non disponible |
+| Office de Tourisme Vallée de la Drôme | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
 | Office du tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
 | Pays des Écrins | [Rando Pays des Écrins](https://rando.paysdesecrins.com/) | Non disponible |
 | Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | Non disponible |
