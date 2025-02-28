@@ -68,6 +68,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional du Perche | [Rando Perche](https://rando-perche.fr/) | Non disponible |
 | Parc Naturel Régional du Pilat | [Pilat Rando](https://pilat-rando.fr) | Non disponible |
 | Parc Naturel Régional des Vosges du Nord | [Rando Vosges Nord](https://www.randovosgesdunord.fr/) | Non disponible |
+| Parc Naturel Régional du Morvan | [Rando Parc du Morvan](https://rando.parcdumorvan.org) | Non disponible |
 
 ## 🏡 Autres Structures
 
