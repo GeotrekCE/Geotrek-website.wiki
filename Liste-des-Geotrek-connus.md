@@ -7,7 +7,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | **Structure** | **URL Rando** | **App Mobile** |
 |---------------|---------------|----------------|
 | Agence Régionale du Tourisme Grand-Est | [Rando Ardennes](https://randonnee-ardennes.com/) / [Destination Champagne](https://rando.destinationchampagne.fr/) | Non disponible |
-| AURA Tourisme | [La Région du Vélo](https://www.laregionduvelo.fr/) / [Alpes Rando](https://alpesrando.net/) | Non disponible |
+| AURA Tourisme | [La Région du Vélo](https://www.laregionduvelo.fr/) | Non disponible |
 
 ## 🌏 Conseils départementaux
 
@@ -41,8 +41,8 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 |---------------|---------------|----------------|
 | Parc National Amazonien de Guyane | Non disponible | Non disponible |
 | Parc National des Calanques | Non disponible | Non disponible |
-| Parc National des Cévennes | [Destination Cévennes](https://destination.cevennes-parcnational.fr/) / [Rando Lozère](https://rando.lozere.fr/) | Non disponible |
-| Parc National des Écrins | [Rando Écrins](https://rando.ecrins-parcnational.fr/) / [Destination Écrins](https://destination.ecrins-parcnational.fr/) / [Alpes Rando](https://www.alpesrando.net) | Non disponible |
+| Parc National des Cévennes | [Destination Cévennes](https://destination.cevennes-parcnational.fr/) | Non disponible |
+| Parc National des Écrins | [Destination Écrins](https://destination.ecrins-parcnational.fr) / [Grand tour des Écrins](https://www.grand-tour-ecrins.fr) | Non disponible |
 | Parc National de Forêts | [Rando Forêts](https://rando.forets-parcnational.fr/) | Non disponible |
 | Parc National de Guadeloupe | [Rando Guadeloupe](https://www.randoguadeloupe.gp/) | [Google Play](https://play.google.com/store/apps/details?id=com.guadeloupe.rando) / [Apple Store](https://apps.apple.com/us/app/rando-guadeloupe/id1261275189?l=fr&ls=1) |
 | Parc National du Mercantour | [Destination Mercantour](http://destination.marittimemercantour.eu/) | Non disponible |
@@ -71,7 +71,10 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional des Vosges du Nord | [Rando Vosges Nord](https://www.randovosgesdunord.fr/) | Non disponible |
 | Parc Naturel Régional du Morvan | [Rando Morvan](https://rando.parcdumorvan.org) | Non disponible |
 | Parc Naturel Régional du Livradois-Forez | [Rando Livradois-Forez](https://rando.parc-livradois-forez.org/) | Non disponible |
-| Parcs Naturels Régionaux d'Ile-de-France | [Rando Idf](https://rando.pnr-idf.fr/) | Non disponible |
+| Parc Naturel Régional du Vexin français | [Rando IdF](https://rando.pnr-idf.fr/) | Non disponible |
+| Parc Naturel Régional Oise-Pays de France | [Rando IdF](https://rando.pnr-idf.fr/) | Non disponible |
+| Parc Naturel Régional de la Haute Vallée de Chevreuse | [Rando IdF](https://rando.pnr-idf.fr/) | Non disponible |
+| Parc Naturel Régional du Gâtinais français | [Rando IdF](https://rando.pnr-idf.fr/) | Non disponible |
 | Parc Naturel Régional du Vercors | [Rando Vercors](https://rando.parc-du-vercors.fr/) | Non disponible |
 | Parc Naturel Régional de Mille vaches en Limousin| [Rando Mille Vaches](https://rando-millevaches.fr/) | Non disponible|
 | Parc Naturel Régional des volcans d'Auvergne | [Découvrir Parc Volcan](https://www.decouvrir.parcdesvolcans.fr/randonnees)| Non disponible |
@@ -89,14 +92,14 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Communauté de Communes Vallées de Gavarnie | [Rando Vallées de Gavarnie](https://rando.valleesdegavarnie.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651) |
 | Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296) |
 | Office du tourisme Cévennes d'Ardèche | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
-| Office de Tourisme Vallée de la Drôme | [Vallée de la Drôme Rando](https://randonnee-vallee-de-la-drome.com/) | Non disponible |
+| Office de Tourisme Vallée de la Drôme | Non disponible | Non disponible |
 | Office du tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
 | Pays des Écrins | [Rando Pays des Écrins](https://rando.paysdesecrins.com/) | Non disponible |
 | Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | Non disponible |
 | Conservatoire d’Espaces Naturels de Haute-Savoie | [Rando Nature Haute-Savoie](http://rando.nature-haute-savoie.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.naturehautesavoie) / [Apple Store](https://apps.apple.com/us/app/randonature-haute-savoie/id1570251355) |
 | Espace Nordique Jurassien | [Snowmap Jurassien](https://snowmap.espacenordiquejurassien.com/) / [Jura Outdoor](https://www.jura-outdoor.com/) | Non disponible |
 | Via Columbani | [Via Columbani](https://viacolumbani.com/) | Non disponible |
-| LPO Biodiv Sport | [Biodiv Sports](https://biodiv-sports.fr/) | Non disponible |
+| LPO Biodiv'Sports | [Biodiv'Sports](https://biodiv-sports.fr/) | Non disponible |
 | Maison des Vins & du Tourisme - Rhône Crussol | [Rando Rhône Crussol](https://rando.rhonecrussol-ardeche.com/) | Non disponible |
-| Itinéraires Touristiques des Abbayes Chalaisiennes | [ITAC](https://rando.itineraireschalaisiens.fr/) / [Alpes Rando](https://www.alpesrando.net)| Non disponible |
+| Itinéraires Touristiques des Abbayes Chalaisiennes | [ITAC](https://rando.itineraireschalaisiens.fr/) | Non disponible |
 
