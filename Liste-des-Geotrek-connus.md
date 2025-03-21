@@ -64,7 +64,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional de la Sainte-Baume | [Chemins des Parcs](https://www.cheminsdesparcs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.cheminsdesparcs.rando&hl=fr&gl=US) / [Apple Store](https://apps.apple.com/fr/app/chemins-des-parcs/id1397337469) |
 | Parc Naturel Régional de l'Aubrac | [Rando Aubrac](https://www.rando-aubrac.fr/) | Non disponible |
 | Parc Naturel Régional des Grands Causses | [Rando Grands Causses](https://rando.parc-grands-causses.fr/) | Non disponible |
-| Parc Naturel Régional des Monts d'Ardèche | [Destination Monts d'Ardèche](https://www.destination-parc-monts-ardeche.fr/) | Non disponible |
+| Parc Naturel Régional des Monts d'Ardèche | [Destination Monts d'Ardèche](https://www.destination-parc-monts-ardeche.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.parcmontsardeche.rando&hl=fr&pli=1) / [Apple Store](https://apps.apple.com/fr/app/rando-monts-dard%C3%A8che/id1453579221) |
 | Parc Naturel Régional Normandie-Maine | [Tourisme Normandie-Maine](https://tourisme.parc-naturel-normandie-maine.fr/) | Non disponible |
 | Parc Naturel Régional du Perche | [Rando Perche](https://rando-perche.fr/) | Non disponible |
 | Parc Naturel Régional du Pilat | [Pilat Rando](https://pilat-rando.fr) | Non disponible |
