@@ -17,6 +17,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Conseil départemental des Hautes-Alpes (CD05) | [Alpes Rando](https://alpesrando.net/) | Non disponible |
 | Conseil départemental des Alpes-Maritimes (CD06) | Non disponible | Non disponible |
 | Conseil départemental de l’Ariège (CD09) | Non disponible | Non disponible |
+| Conseil départemental de l’Aude (CD11) | [Rando Aude](https://rando-sports-nature.aude.fr/) | Non disponible |
 | Conseil départemental des Côtes-d'Armor (CD22) | Non disponible | Non disponible |
 | Conseil départemental du Doubs (CD25) | [Explore Doubs](https://explore.doubs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.doubs) / [Apple Store](https://apps.apple.com/nz/app/exploredoubs/id6503300810) |
 | Conseil départemental du Gard (CD30) | [Rando Gard](https://rando.gard.fr/) | Non disponible |
