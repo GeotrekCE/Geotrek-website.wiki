@@ -103,4 +103,5 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | LPO Biodiv'Sports | [Biodiv'Sports](https://biodiv-sports.fr/) | Non disponible |
 | Maison des Vins & du Tourisme - Rhône Crussol | [Rando Rhône Crussol](https://rando.rhonecrussol-ardeche.com/) | Non disponible |
 | Itinéraires Touristiques des Abbayes Chalaisiennes | [ITAC](https://rando.itineraireschalaisiens.fr/) | Non disponible |
+|Coeur d'Ardèche |[Rando Ardèche Buissonière](https://rando.ardeche-buissonniere.fr)| Non dispo|
 
