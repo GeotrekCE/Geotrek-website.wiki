@@ -80,6 +80,8 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional de Mille vaches en Limousin| [Rando Mille Vaches](https://rando-millevaches.fr/) | Non disponible|
 | Parc Naturel Régional des volcans d'Auvergne | [Découvrir Parc Volcan](https://www.decouvrir.parcdesvolcans.fr/randonnees)| Non disponible |
 | Parc Naturel Régional de Loire-Anjou-Touraine| [Rando Loire-Anjou-Touraine](https://rando-loireanjoutouraine.fr/) | Non disponible |
+| Parc Naturel Régional du Haut-Jura| [Haut-Jura Rando](https://randonature.parc-haut-jura.fr/)| Non disponible|
+| Parc Naturel Régional du Massif des Bauges| [Rando Massif des Bauges](https://rando.parcdesbauges.com/)| Non disponible |
 
 ## 🏡 Autres Structures
 
