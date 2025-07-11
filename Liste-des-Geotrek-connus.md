@@ -93,14 +93,15 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Communauté de Communes Cœur et Coteaux du Comminges | [Rando Comminges](https://rando.coeurcoteaux-comminges.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccccc) / [Apple Store](https://apps.apple.com/us/app/rando-comminges/id1474767589?l=fr&ls=1) |
 | Communauté de communes des Pyrénées Haut-Garonnaises | [Rando Pyrénées Haut-Garonnaises](https://rando.cc-pyreneeshautgaronnaises.fr/) | Non disponible |
 | Communauté de Communes Inter Caux Vexin | [Rando Inter Caux Vexin](https://rando.intercauxvexin.fr/) | Non disponible |
-| Communauté de Communes Vallées de Gavarnie | [Rando Vallées de Gavarnie](https://rando.valleesdegavarnie.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651) |
+| Communauté de Communes Vallées des Gaves | [Rando Vallées de Gavarnie](https://rando.valleesdegavarnie.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651) |
 | Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296) |
 | Office de tourisme Cévennes d'Ardèche | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
 | Office de tourisme Ardèche Grand Air |[Rando Ardèche Grand Air](https://rando.ardechegrandair.com/)| Non disponible|
 | Office de Tourisme Vallée de la Drôme | Non disponible | Non disponible |
 | Office de tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
+| Office de Tourisme Sud Vienne Poitou | (Rando Sud Vienne Poitou)[https://rando.sudviennepoitou.com/]| Non Disponible|
 | Pays des Écrins | [Rando Pays des Écrins](https://rando.paysdesecrins.com/) | Non disponible |
-| Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | Non disponible |
+| Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | [Apple Store] (https://apps.apple.com/fr/app/rando-en-sud-vienne-poitou/id1566104122) |
 | Conservatoire d’Espaces Naturels de Haute-Savoie | [Rando Nature Haute-Savoie](http://rando.nature-haute-savoie.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.naturehautesavoie) / [Apple Store](https://apps.apple.com/us/app/randonature-haute-savoie/id1570251355) |
 | Espace Nordique Jurassien | [Snowmap Jurassien](https://snowmap.espacenordiquejurassien.com/) / [Jura Outdoor](https://www.jura-outdoor.com/) | Non disponible |
 | Via Columbani | [Via Columbani](https://viacolumbani.com/) | Non disponible |
