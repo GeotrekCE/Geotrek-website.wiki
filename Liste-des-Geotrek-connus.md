@@ -99,7 +99,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Office de tourisme Ardèche Grand Air |[Rando Ardèche Grand Air](https://rando.ardechegrandair.com/)| Non disponible|
 | Office de Tourisme Vallée de la Drôme | Non disponible | Non disponible |
 | Office de tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
-| Office de Tourisme Sud Vienne Poitou | (Rando Sud Vienne Poitou)[https://rando.sudviennepoitou.com/]| Non Disponible|
+| Office de Tourisme Sud Vienne Poitou | [Rando Sud Vienne Poitou](https://rando.sudviennepoitou.com/)| Non Disponible|
 | Pays des Écrins | [Rando Pays des Écrins](https://rando.paysdesecrins.com/) | Non disponible |
 | Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | [Apple Store] (https://apps.apple.com/fr/app/rando-en-sud-vienne-poitou/id1566104122) |
 | Conservatoire d’Espaces Naturels de Haute-Savoie | [Rando Nature Haute-Savoie](http://rando.nature-haute-savoie.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.naturehautesavoie) / [Apple Store](https://apps.apple.com/us/app/randonature-haute-savoie/id1570251355) |
