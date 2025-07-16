@@ -35,7 +35,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Conseil départemental du Var (CD83) | [Sport Nature Var](https://sportnature.var.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.sportnaturevar) / [Apple Store](https://apps.apple.com/us/app/sport-nature-var/id1570119081) |
 | Conseil départemental du Vaucluse (CD84) | Non disponible | Non disponible |
 | Conseil départemental du Val d’Oise (CD95) | Non disponible | Non disponible |
-| Département du Doubs | [Explore Doubs](https://explore.doubs.fr/)| [Google PLay](https://play.google.com/store/apps/details?id=io.geotrek.doubs) / [Apple Store] (https://apps.apple.com/fr/app/exploredoubs/id6503300810) |
+
 
 ## 🌳 Parcs Nationaux
 
@@ -101,7 +101,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Office de tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
 | Office de Tourisme Sud Vienne Poitou | [Rando Sud Vienne Poitou](https://rando.sudviennepoitou.com/)| Non Disponible|
 | Pays des Écrins | [Rando Pays des Écrins](https://rando.paysdesecrins.com/) | Non disponible |
-| Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | [Apple Store] (https://apps.apple.com/fr/app/rando-en-sud-vienne-poitou/id1566104122) |
+| Pays de Lamastre Ardèche | [Rando Lamastre](https://rando.pays-lamastre-tourisme.com/) | [Apple Store](https://apps.apple.com/fr/app/rando-en-sud-vienne-poitou/id1566104122) |
 | Conservatoire d’Espaces Naturels de Haute-Savoie | [Rando Nature Haute-Savoie](http://rando.nature-haute-savoie.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.naturehautesavoie) / [Apple Store](https://apps.apple.com/us/app/randonature-haute-savoie/id1570251355) |
 | Espace Nordique Jurassien | [Snowmap Jurassien](https://snowmap.espacenordiquejurassien.com/) / [Jura Outdoor](https://www.jura-outdoor.com/) | Non disponible |
 | Via Columbani | [Via Columbani](https://viacolumbani.com/) | Non disponible |
