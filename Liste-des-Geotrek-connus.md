@@ -109,7 +109,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Maison des Vins & du Tourisme - Rhône Crussol | [Rando Rhône Crussol](https://rando.rhonecrussol-ardeche.com/) | Non disponible |
 | Itinéraires Touristiques des Abbayes Chalaisiennes | [ITAC](https://rando.itineraireschalaisiens.fr/) | Non disponible |
 |Coeur d'Ardèche |[Rando Ardèche Buissonière](https://rando.ardeche-buissonniere.fr)| Non disponible|
-|Montagne d'Ardèche|[Rando Montagne d'Ardèche](https://rando.montagnedardeche.com/search?practices=4) (page d'accueil vide?)|Non disponible|
+|Montagne d'Ardèche|[Rando Montagne d'Ardèche](https://rando.montagnedardeche.com/search?practices=4)|Non disponible|
 |Ardèche Hautes Vallées|[Rando Ardèche Hautes Vallées](https://rando.ardeche-hautes-vallees.fr)|Non disponible|
 |CC Conflent-Canigó| [Rando Tourisme Canigo](https://rando.tourisme-canigo.com/)| Non disponible|
 
