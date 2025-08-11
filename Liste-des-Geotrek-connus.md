@@ -51,6 +51,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc National de Port-Cros | [Destination Port-Cros](https://destination.portcros-parcnational.fr/) | Non disponible |
 | Parc National de la Réunion | [Rando Tec-Tec](http://randotectec.reunion-parcnational.fr/) | [Google Play](https://play.google.com/store/apps/details?id=com.tectec.rando&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/rando-tec-tec/id1339703678) |
 | Parc National de la Vanoise | [Rando Vanoise](https://rando.vanoise.com/) | Non disponible |
+| Parc national de la Vallée de la Semois (BE) | Non disponible | Non disponible |
 
 ## 🌲 Parcs Naturels Régionaux
 
