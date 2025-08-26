@@ -85,7 +85,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Parc Naturel Régional du Haut-Jura| [Haut-Jura Rando](https://randonature.parc-haut-jura.fr/)| Non disponible|
 | Parc Naturel Régional du Massif des Bauges| [Rando Massif des Bauges](https://rando.parcdesbauges.com/)| Non disponible |
 
-## 🏡 Autres Structures
+## 🏡 Autres structures
 
 | **Structure** | **URL Rando** | **App Mobile** |
 |---------------|---------------|----------------|
