@@ -98,7 +98,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296) |
 | Office de tourisme Cévennes d'Ardèche | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
 | Office de tourisme Ardèche Grand Air |[Rando Ardèche Grand Air](https://rando.ardechegrandair.com/)| Non disponible|
-| Office de tourisme Serre-Poncon |[Rando Serre-Poncon](https://rando.serreponcon.com/)| Non disponible|
+| Office de tourisme Serre-Poncon |[Rando Serre-Poncon](https://www.rando-serreponcon.com/)| Non disponible|
 | Office de tourisme Vallée de la Drôme | Non disponible | Non disponible |
 | Office de tourisme du Grand Carcassonne | [Rando Grand Carcassonne](https://rando.grand-carcassonne-tourisme.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.grandcarcassonne) / [Apple Store](https://apps.apple.com/us/app/id1520380784) |
 | Office de Tourisme Sud Vienne Poitou | [Rando Sud Vienne Poitou](https://rando.sudviennepoitou.com/)| Non Disponible|
