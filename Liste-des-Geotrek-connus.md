@@ -110,9 +110,9 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | LPO Biodiv'Sports | [Biodiv'Sports](https://biodiv-sports.fr/) | Non disponible |
 | Maison des Vins & du Tourisme - Rhône Crussol | [Rando Rhône Crussol](https://rando.rhonecrussol-ardeche.com/) | Non disponible |
 | Itinéraires Touristiques des Abbayes Chalaisiennes | [ITAC](https://rando.itineraireschalaisiens.fr/) | Non disponible |
-|Coeur d'Ardèche |[Rando Ardèche Buissonière](https://rando.ardeche-buissonniere.fr)| Non disponible|
-|Montagne d'Ardèche|[Rando Montagne d'Ardèche](https://rando.montagnedardeche.com/search?practices=4)|Non disponible|
-|Ardèche Hautes Vallées|[Rando Ardèche Hautes Vallées](https://rando.ardeche-hautes-vallees.fr)|Non disponible|
-|CC Conflent-Canigó| [Rando Tourisme Canigo](https://rando.tourisme-canigo.com/)| Non disponible|
-|Commune de Torgnon| [Geotrek Torgnon](https://geotrek.tourscience.torgnon.org)| Non disponible|
-
+| Coeur d'Ardèche | [Rando Coeur d'Ardèche](https://rando.coeur-ardeche.fr)| Non disponible |
+| Gorges de l'Ardèche | [Rando Gorges de l'Ardèche](https://randonnee.gorges-ardeche.fr) | Non disponible |
+| Montagne d'Ardèche | [Rando Montagne d'Ardèche](https://rando.montagnedardeche.com/search?practices=4) | Non disponible |
+| Ardèche Hautes Vallées | [Rando Ardèche Hautes Vallées](https://rando.ardeche-hautes-vallees.fr) | Non disponible |
+| CC Conflent-Canigó | [Rando Tourisme Canigo](https://rando.tourisme-canigo.com/) | Non disponible |
+| Commune de Torgnon | [Geotrek Torgnon](https://geotrek.tourscience.torgnon.org) | Non disponible |
