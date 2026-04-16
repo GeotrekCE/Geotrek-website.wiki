@@ -96,7 +96,8 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Communauté de Communes Inter Caux Vexin | [Rando Inter Caux Vexin](https://rando.intercauxvexin.fr/) | Non disponible |
 | Communauté de Communes Vallées des Gaves | [Rando Vallées de Gavarnie](https://rando.valleesdegavarnie.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.ccpvg) / [Apple Store](https://apps.apple.com/nz/app/rando-vall%C3%A9es-de-gavarnie/id1520646651) |
 |Communauté de communes d'Ardèche en Hermitage | [Trahce](https://trahce.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.archeagglo&hl=fr) |
-| Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/nz/app/balade-%C3%A0-compi%C3%A8gne-pierrefonds/id6449827296) |
+|Communauté de Communes du Sisteronais-Buëch | [Rando Sisteron Alpes Provençales](https://rando.sisteron-alpesprovencales.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.buech&hl=fr) / [Apple Store](https://play.google.com/store/apps/details?id=io.geotrek.buech&hl=fr)|
+| Agglomération de la région de Compiègne | [Balades à Compiègne-Pierrefonds](https://itineraires.compiegne-pierrefonds.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.compiegne.geotrek&hl=en_US) / [Apple Store](https://apps.apple.com/fr/app/rando-sisteron-bu%C3%ABch/id1472364672) |
 | Office de tourisme Cévennes d'Ardèche | [Rando Cévennes Ardèche](https://rando.cevennes-ardeche.com) | Non disponible |
 | Office de tourisme Ardèche Grand Air |[Rando Ardèche Grand Air](https://rando.ardechegrandair.com/)| Non disponible|
 | Office de tourisme Serre-Poncon |[Rando Serre-Poncon](https://www.rando-serreponcon.com/)| Non disponible|
