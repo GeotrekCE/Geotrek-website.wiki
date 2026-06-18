@@ -1,6 +1,6 @@
 # 🌍 **[Carte des utilisateurs](https://geotrek.fr/utilisateurs.html)** 🌍
 
-Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes en ligne et applications mobiles associées. Les données sont organisées par types d'organisation (régions, conseils départementaux, parcs nationaux, etc.) pour une recherche facilitée. Cliquez sur les liens pour accéder directement aux ressources.
+Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes de valorisation en ligne et applications mobiles associées. Les données sont organisées par types d'organisation (régions, conseils départementaux, parcs nationaux, etc.) pour une recherche facilitée. Cliquez sur les liens pour accéder directement aux ressources.
 
 ## 🏞️ Régions
 
@@ -23,7 +23,6 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Conseil départemental de Haute-Loire (CD43) | [Sports Nature Haute-Loire](https://sportsnature.hauteloire.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.hauteloire&hl=en_US) / [Apple Store](https://apps.apple.com/fr/app/rando-s-en-haute-loire/id1533235343) |
 | Conseil départemental de Loire-Atlantique (CD44) | [Rando Loire-Atlantique](https://rando.loire-atlantique.fr/) | [Google Play](https://apps.apple.com/fr/app/rando-loire-atlantique/id996032017) / [Apple Store](https://play.google.com/store/apps/details?id=com.makinacorpus.randoloireatlantique&hl=fr&gl=fr) |
 | Conseil départemental du Lot (CD46) | Non disponible | Non disponible |
-| Conseil départemental de la Lozère (CD48) | [Rando Lozère](https://rando.lozere.fr/) | Non disponible |
 | Conseil départemental de l’Orne (CD61) | [Randonnée Normandie](https://www.randonnee-normandie.com/) | Non disponible |
 | Conseil départemental du Pas-de-Calais (CD62) | [Escapade 62](https://www.escapade62.fr/) | Non disponible |
 | Conseil départemental des Pyrénées-Atlantiques (CD64) | [Nature 64](https://nature64.fr/) | Non disponible |
