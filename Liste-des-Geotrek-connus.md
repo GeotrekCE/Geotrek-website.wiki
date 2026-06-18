@@ -121,4 +121,3 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Montagne d'Ardèche | [Rando Montagne d'Ardèche](https://rando.montagnedardeche.com/search?practices=4) | Non disponible |
 | Ardèche Hautes Vallées | [Rando Ardèche Hautes Vallées](https://rando.ardeche-hautes-vallees.fr) | Non disponible |
 | CC Conflent-Canigó | [Rando Tourisme Canigo](https://rando.tourisme-canigo.com/) | Non disponible |
-| Commune de Torgnon | [Geotrek Torgnon](https://geotrek.tourscience.torgnon.org) | Non disponible |
