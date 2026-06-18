@@ -6,7 +6,6 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 
 | **Structure** | **URL Rando** | **App Mobile** |
 |---------------|---------------|----------------|
-| Agence Régionale du Tourisme Grand-Est | [Rando Ardennes](https://randonnee-ardennes.com/) / [Destination Champagne](https://rando.destinationchampagne.fr/) | Non disponible |
 | AURA Tourisme | [La Région du Vélo](https://www.laregionduvelo.fr/) | Non disponible |
 
 ## 🌏 Conseils départementaux
