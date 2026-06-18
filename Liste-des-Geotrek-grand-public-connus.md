@@ -6,7 +6,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 
 | **Structure** | **URL Rando** | **App Mobile** |
 |---------------|---------------|----------------|
-| FFC | [Parcours vélo FFC](https://parcours-velo.ffc.fr/) | Non disponible |
+| Fédération Française de Cyclisme (FFC) | [Parcours vélo FFC](https://parcours-velo.ffc.fr/) | Non disponible |
 
 ## 🏞️ Régions
 
