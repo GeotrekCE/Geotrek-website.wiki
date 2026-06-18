@@ -1,6 +1,6 @@
 # 🌍 **[Carte des utilisateurs](https://geotrek.fr/utilisateurs.html)** 🌍
 
-Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes de valorisation en ligne et applications mobiles associées. Les données sont organisées par types d'organisation (régions, conseils départementaux, parcs nationaux, etc.) pour une recherche facilitée. Cliquez sur les liens pour accéder directement aux ressources.
+Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes en ligne et applications mobiles associées. Les données sont organisées par types d'organisation (régions, conseils départementaux, parcs nationaux, etc.) pour une recherche facilitée. Cliquez sur les liens pour accéder directement aux ressources.
 
 ## 🏅 Fédérations
 
