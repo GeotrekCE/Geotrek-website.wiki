@@ -2,6 +2,12 @@
 
 Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes de valorisation en ligne et applications mobiles associées. Les données sont organisées par types d'organisation (régions, conseils départementaux, parcs nationaux, etc.) pour une recherche facilitée. Cliquez sur les liens pour accéder directement aux ressources.
 
+## 🏅 Fédérations
+
+| **Structure** | **URL Rando** | **App Mobile** |
+|---------------|---------------|----------------|
+| FFC | [Parcours vélo FFC](https://parcours-velo.ffc.fr/) | Non disponible |
+
 ## 🏞️ Régions
 
 | **Structure** | **URL Rando** | **App Mobile** |
@@ -19,11 +25,13 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Conseils départementaux de l’Aube et de la Marne | Non disponible | Non disponible |
 | Conseil départemental des Côtes-d'Armor (CD22) | Non disponible | Non disponible |
 | Conseil départemental du Doubs (CD25) | [Explore Doubs](https://explore.doubs.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.doubs) / [Apple Store](https://apps.apple.com/nz/app/exploredoubs/id6503300810) |
+| Conseil départemental de l'Eure | Non disponible | Non disponible |
 | Conseil départemental du Gard (CD30) | [Rando Gard](https://rando.gard.fr/) | Non disponible |
 | Conseil départemental du Jura (CD39) | [Jura Outdoor](https://www.jura-outdoor.com/) | [Google Play](https://play.google.com/store/apps/details?id=io.jura.geotrek) / [Apple Store](https://apps.apple.com/app/jura-outdoor/id6446137384) |
 | Conseil départemental de Haute-Loire (CD43) | [Sports Nature Haute-Loire](https://sportsnature.hauteloire.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.hauteloire&hl=en_US) / [Apple Store](https://apps.apple.com/fr/app/rando-s-en-haute-loire/id1533235343) |
 | Conseil départemental de Loire-Atlantique (CD44) | [Rando Loire-Atlantique](https://rando.loire-atlantique.fr/) | [Google Play](https://apps.apple.com/fr/app/rando-loire-atlantique/id996032017) / [Apple Store](https://play.google.com/store/apps/details?id=com.makinacorpus.randoloireatlantique&hl=fr&gl=fr) |
 | Conseil départemental du Lot (CD46) | Non disponible | Non disponible |
+| Conseil départemental de la Lozère (CD48) | Non disponible | Non disponible |
 | Conseil départemental de l’Orne (CD61) | [Randonnée Normandie](https://www.randonnee-normandie.com/) | Non disponible |
 | Conseil départemental du Pas-de-Calais (CD62) | [Escapade 62](https://www.escapade62.fr/) | Non disponible |
 | Conseil départemental des Pyrénées-Atlantiques (CD64) | [Nature 64](https://nature64.fr/) | Non disponible |
@@ -32,6 +40,7 @@ Ce document répertorie les structures utilisant Geotrek, avec leurs plateformes
 | Conseil départemental du Tarn (CD81) | [Rando Pleine Nature Tarn](https://randopleinenature.tarn.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.tarnpleinenature) / [Apple Store](https://apps.apple.com/fr/app/tarn-pleine-nature/id1627448361) |
 | Conseil départemental du Var (CD83) | [Sport Nature Var](https://sportnature.var.fr/) | [Google Play](https://play.google.com/store/apps/details?id=io.geotrek.sportnaturevar) / [Apple Store](https://apps.apple.com/us/app/sport-nature-var/id1570119081) |
 | Conseil départemental du Vaucluse (CD84) | Non disponible | Non disponible |
+| Conseil départemental de la Haute Vienne (CD87) | Non disponible | Non disponible |
 | Conseil départemental du Val d’Oise (CD95) | Non disponible | Non disponible |
 
 
